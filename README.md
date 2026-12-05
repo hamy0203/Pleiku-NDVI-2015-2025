@@ -25,7 +25,7 @@ The notebook is `Pleiku_NDVI_2015_2025.ipynb`. It is safe to stop and restart: y
 - **Dates used:** 1 March of each year, 2015–2025
 - **Satellite instruments** (from the file names): PROBA-V for 2015–2018, OLCI (Sentinel-3) for 2019–2025
 
-The small cropped files are in `data_pleiku/`. The original 2 GB globe files are not in this repository.
+The small cropped files are in `data_pleiku/` and are unmasked (max 0.936). They must be masked at load time to keep values up to 0.92. The original 2 GB globe files are not in this repository.
 
 ## Results (1st March only)
 
