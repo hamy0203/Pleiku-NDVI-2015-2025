@@ -82,4 +82,4 @@ pip install xarray netCDF4 numpy pandas matplotlib cartopy hda
 
 ## Credits
 
-Inspired by the *WEkEO Earth Sessions – Python for Earth Data* tutorial (["Is the land getting greener or browner?"] (https://youtu.be/RFgbEO9dlL0)). This repository contains my own code, adapted to a different area.
+Inspired by the *WEkEO Earth Sessions – Python for Earth Data* tutorial (["Is the land getting greener or browner?"](https://youtu.be/RFgbEO9dlL0)). This repository contains my own code, adapted to a different area.
